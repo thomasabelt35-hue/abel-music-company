@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subscribe - Abel Music</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            color:white;
+            text-align:center;
+
+            /* SAME BACKGROUND */
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+            url("music-bg.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        nav{
+            background: rgba(0,0,0,0.8);
+            padding:15px;
+        }
+
+        nav a{
+            color:white;
+            margin:0 20px;
+            text-decoration:none;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        .container{
+            background: rgba(0,0,0,0.7);
+            width:350px;
+            margin:60px auto;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 20px rgba(0,0,0,0.5);
+        }
+
+        h2{
+            color:gold;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px 0;
+            border:none;
+            border-radius:5px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:gold;
+            border:none;
+            font-size:16px;
+            cursor:pointer;
+            border-radius:5px;
+            font-weight:bold;
+        }
+
+        button:hover{
+            background:orange;
+        }
+
+        .success{
+            color:lightgreen;
+            margin-top:15px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="genres.html">Genres</a>
+        <a href="subscribe.html">Subscribe</a>
+    </nav>
+
+    <div class="container">
+        <h2>Abel Music Premium</h2>
+        <p>Unlock full music production lessons</p>
+        <h3>$10 / Month</h3>
+
+        <form id="paymentForm">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Card Number (Demo)" required>
+            <input type="text" placeholder="Expiry (MM/YY)" required>
+            <input type="text" placeholder="CVV" required>
+
+            <button type="submit">Subscribe Now</button>
+        </form>
+
+        <p class="success" id="successMsg"></p>
+    </div>
+
+<script>
+document.getElementById("paymentForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("successMsg").innerText =
+    "Subscription Successful! (Demo Only)";
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abel Music Company</title>
+
+<style>
+/* Background */
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+    text-align:center;
+
+    /* Music style background */
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url("https://images.unsplash.com/photo-1511379938547-c1f69419868d");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Navigation bar */
+nav{
+    background: rgba(0,0,0,0.6);
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* Main container */
+.container{
+    padding:50px 20px;
+}
+
+/* Logo */
+.logo{
+    width:600px;
+}
+/* Headings */
+h1{
+    font-size:40px;
+    margin:10px 0;
+}
+
+.tagline{
+    font-size:22px;
+    color:gold;
+    margin-bottom:20px;
+}
+
+/* Content box */
+.content-box{
+    background: rgba(0,0,0,0.6);
+    padding:25px;
+    border-radius:10px;
+    max-width:700px;
+    margin:auto;
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    margin:10px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:orange;
+}
+
+/* Media */
+audio, video{
+    margin-top:15px;
+    width:100%;
+}
+
+/* Footer */
+footer{
+    margin-top:40px;
+    padding:15px;
+    background:rgba(0,0,0,0.7);
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="Gneres.html">Genres</a>
+    <a href="subscribe.html">Subscribe</a>
+</nav>
+
+<div class="container">
+
+    <!-- Logo -->
+    <img src="logo.PNG" alt="Abel Music Logo" class="logo">
+
+    <h1>Abel Music Company</h1>
+    <p class="tagline">We make your dreams turn into sound</p>
+
+    <div class="content-box">
+        <h2>Welcome</h2>
+        <p>
+        Every musician deserves a global audience. At Abel Music Company,
+        we help you learn music production, understand sound, and grow your talent.
+        </p>
+
+        <p>
+        Music is our passion and we take pride in building the next generation of producers.
+        </p>
+
+        <a href="Gneres.html" class="btn">Explore Genres</a>
+        <a href="subsricbe.html" class="btn">Subscribe Now</a>
+
+        <!-- Audio -->
+        <h3>Sample Audio</h3>
+        <audio controls>
+            <source src="Obaka Audio.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Video -->
+        <h3>Watch Our Video</h3>
+        <video controls>
+            <source src="AB Video.mp4" type="video/mp4">
+        </video>
+
+    </div>
+</div>
+
+<footer>
+© 2026 Abel Music Company | All Rights Reserved
+</footer>
+
+</body>
+</html>
